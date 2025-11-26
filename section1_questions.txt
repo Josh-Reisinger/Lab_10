@@ -1,0 +1,39 @@
+Advantages and Disadvantages of Representing Sparse Matrices:
+
+    Default (Simple Matrix) Representation allows direct O(1) element access, is easy to
+    implement, and integrates well with standard libraries. However, it wastes memory by
+    storing all elements including zeros, does not scale well as matrix size increases, and
+    performs unnecessary computations on zero values.
+
+    Linked List Representation stores only nonzero entries, conserving memory and allowing
+    efficient iteration over nonzero elements. The disadvantages are slower arbitrary element
+    access (O(n) time), more complex implementation, additional storage overhead for pointers,
+    and incompatibility with many standard matrix algorithms and libraries that expect dense
+    formats.
+
+Public Health, Safety, Welfare, Social, Environmental, and Economic Impacts
+
+    Machine Learning:
+        Using dense representation for sparse data wastes memory and slows
+        training dramatically, making it infeasible for large datasets and limiting the impact of
+        solutions.
+
+    Recommendation Systems:
+        Ignoring sparsity in user-item matrices consumes excess resources,
+        reducing service quality, slowing feature delivery, and limiting the ability to scale
+        personalization.
+
+    Flight Controller:
+        Unnecessary computation increases response latency and can cause memory
+        exhaustion, leading to slower control actions that threaten public safety and system
+        reliability.
+
+    Power Systems Controller:
+        Ignoring sparsity causes delays in fault detection and
+        optimization, resulting in less reliable grids that affect social welfare and economic
+        stability during emergencies.
+
+    Telecommunications:
+        Failing to leverage sparsity increases hardware and energy costs with
+        environmental impact, slows network operations, and reduces service quality and
+        accessibility.

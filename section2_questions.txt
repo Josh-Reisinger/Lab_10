@@ -1,0 +1,51 @@
+Section 2 run result:
+    PS C:\Users\reisi\OneDrive - Southern Illinois University\Files\2025 Fall\ECE 321L\Lab_10> .\section2.exe .\key_file_50MB.txt
+
+    Processing file: .\key_file_50MB.txt for 25000 words
+    Insertion time for Single Linked List (Windows) = 0.008196 seconds
+    Search time for Single Linked List (Windows) = 0.007142 seconds
+    Insertion time for Sorted Linked List (Windows) = 1.129475 seconds
+    Search time for Sorted Linked List (Windows) = 0.003218 seconds
+    Insertion time for Balanced Binary Tree (Windows) = 1.872420 seconds
+    Search time for Balanced Binary Tree (Windows) = 0.002877 seconds
+    Insertion time for AVL Tree (Windows) = 0.014912 seconds
+    Search time for AVL Tree (Windows) = 0.000061 seconds
+
+Section 2 questions:
+
+    Single Linked List:
+        Insertion: O(1) - Adds at head. Search: O(n) - Must traverse entire list.
+        Fast insertion but slow search due to linear traversal.
+
+    Sorted Linked List:
+        Insertion: O(n) - Finds correct position. Search: O(n) - Linear traversal.
+        Slowest insertion (1.129475s) because each element requires position lookup.
+        Search faster than unsorted due to early termination.
+
+    Balanced Binary Tree (BST):
+        Insertion: O(n) worst case. Search: O(log n) average, O(n) worst case.
+        High insertion time (1.872420s) suggests degeneration to linked list structure
+        without proper balancing.
+
+    AVL Tree:
+        Insertion: O(log n) - Balances through rotations. Search: O(log n) - Guaranteed.
+        Best performance with fast insertion (0.014912s) and exceptionally fast search
+        (0.000061s). Maintains balance automatically.
+
+
+    Key Differences:
+
+    Insertion: AVL tree maintains O(log n) despite balancing overhead. Sorted linked
+    list is slowest due to position finding. Unbalanced BST degrades to O(n).
+
+    Search: AVL tree vastly outperforms others because balanced structure guarantees
+    O(log n). Binary trees halve search space per comparison while linked lists check
+    every node.
+
+    Trade-offs: Single linked lists excel at insertion but suffer in search. Sorted
+    linked lists balance search by preordering but pay heavily during insertion.
+    AVL trees balance both operations at O(log n).
+
+    Scalability: With 25,000 words, AVL search (0.000061s) is 117x faster than
+    sorted linked list search (0.003218s), showing the exponential advantage of
+    balanced structures.
